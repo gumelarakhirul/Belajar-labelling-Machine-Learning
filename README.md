@@ -1,3 +1,20 @@
+# Data Labeling Lab
+
+Two notebooks for practicing data labeling before training a machine learning model.
+
+## Start here
+
+[Open `Percobaan_Labelling.ipynb`](Percobaan_Labelling.ipynb)
+
+Compare the practice notebook with [the labeling exercise](Latihan_Labelling.ipynb). Review the label definitions before reusing the data.
+
+## Notebook setup
+
+Open the notebook in Jupyter with a Python kernel. Check its imports and dataset paths before running cells in order. Keep the original data files unchanged.
+
+<details>
+<summary>Original project documentation</summary>
+
 # 📊 Belajar Labelling Machine Learning
 
 Repository ini berisi tugas praktikum Machine Learning mengenai **labelling data menggunakan Python**, termasuk pembuatan *labelling guideline*, proses pelabelan dataset, serta analisis data pelanggan dan review.
@@ -84,3 +101,5 @@ Klasifikasi review produk menjadi:
 
 ## 📌 Catatan
 Project ini dibuat untuk keperluan pembelajaran dan praktikum Machine Learning.
+
+</details>
