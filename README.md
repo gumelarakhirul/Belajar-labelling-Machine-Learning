@@ -1,12 +1,16 @@
 # Data Labeling Lab
 
-Two notebooks for practicing data labeling before training a machine learning model.
+Practice labeling Indonesian restaurant reviews and flagging ambiguous feedback before training a classifier.
 
 ## Start here
 
 [Open `Percobaan_Labelling.ipynb`](Percobaan_Labelling.ipynb)
 
 Compare the practice notebook with [the labeling exercise](Latihan_Labelling.ipynb). Review the label definitions before reusing the data.
+
+## Practice workflow
+
+Start with [the labeling exercise](Latihan_Labelling.ipynb) in a Python 3 kernel. Classify four synthetic reviews and validate your labels. Compare the mixed example with the keyword rules in [the pandas notebook](Percobaan_Labelling.ipynb). Which cues might a simple keyword count miss?
 
 ## Notebook setup
 
